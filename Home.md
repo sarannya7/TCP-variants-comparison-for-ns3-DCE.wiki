@@ -1,6 +1,6 @@
-# Week 1(September 10 to 16,2018)
-* Installed git in our machine.
-* Reading related documents(TCP examples and models in ns3 )
+# Week 1 (September 10 to 16, 2018)
+* Installed git in our machines.
+* Reading related documents(TCP examples and models in ns3,DCE)
 
 # Week 2 (October 22 to 28, 2018)
 * Installed DCE in our machines.
